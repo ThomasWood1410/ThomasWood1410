@@ -1,15 +1,7 @@
-# Hi there, I'm Hai Dang Pham or Thomas Pham 👋
+# Hi there, I'm Hai Dang Pham or Thomas Pham
 
-### 💻 Computer Engineering Student | SoC Design Aspirant
+### Computer Engineering Student | SoC Design and Embedded System student
 Currently pursuing a Bachelor’s in **Computer Engineering** at **Tampere University**, with a clear roadmap toward a Master’s in **System-on-Chip (SoC) design**. I am passionate about the intersection of low-level software and hardware architecture.
-
----
-
-## 🚀 About Me
-- 🏫 **Focus:** Advancing from a mathematical foundation into the world of hardware engineering.
-- 🎯 **Career Goal:** Aspiring to work in **Chip Design** and embedded architecture.
-- ⚙️ **Current Scope:** Bridging high-level algorithms with low-level hardware performance.
-- 🏃 **Daily Habit:** Balancing high-intensity study sessions with gym and sports routine.
 
 ---
 
