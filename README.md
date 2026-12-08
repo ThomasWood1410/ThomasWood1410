@@ -3,9 +3,8 @@
 ### Computer Engineering Student | SoC Design and Embedded System student
 Currently pursuing a Bachelor’s in **Computer Engineering** at **Tampere University**, with a clear roadmap toward a Master’s in **System-on-Chip (SoC) design**. I am passionate about the intersection of low-level software and hardware architecture.
 
----
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Embedded & Hardware
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
