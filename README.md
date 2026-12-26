@@ -2,7 +2,7 @@
 
 **Computer Engineering Student @ Tampere University | Embedded Hardware, Electronics & SoC/FPGA**
 
-I'm pursuing a B.Sc. in Computer Engineering (*Tietotekniikka*) at Tampere University, minoring in **Electronics** and **Power Electronics & Control**, with a planned M.Sc. in **System-on-Chip (SoC) Design**. I enjoy working right at the physical-electrical boundary—turning tight specs into working PCBs, motor/sensor hardware, and deterministic low-level firmware.
+I'm pursuing a B.Sc. in Computer Engineering (*Tietotekniikka*) at Tampere University, minoring in **Electronics** and **Power Electronics & Control**, with a planned M.Sc. in **System-on-Chip (SoC) Design**. I enjoy working right at the physical-electrical boundary - turning tight specs into working PCBs, motor/sensor hardware, and deterministic low-level firmware.
 
 ---
 
@@ -34,12 +34,6 @@ I'm pursuing a B.Sc. in Computer Engineering (*Tietotekniikka*) at Tampere Unive
 #### Scripting & Analysis
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
----
-
-### Currently Building & Learning
-* Custom 2–4 layer PCB design and bench bring-up workflows in **KiCad**
-* Hardware-software co-design bridging **Verilog/FPGA** and **bare-metal C**
-* Practical motor control, power electronics, and 3D-printed mechanical integration
 
 ---
 
